@@ -1,0 +1,1 @@
+You can find the docs here: [https://davidmiazga.github.io/Rsync-GUI-sl](https://davidmiazga.github.io/Rsync-GUI-sl/)
